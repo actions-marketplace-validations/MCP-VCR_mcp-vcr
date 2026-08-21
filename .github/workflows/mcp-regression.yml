@@ -14,7 +14,7 @@ jobs:
     steps:
       # Step 1: Checkout the repository code to access golden snapshots
       - name: Checkout Code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       # Step 2: Set up Python environment
       - name: Set up Python
