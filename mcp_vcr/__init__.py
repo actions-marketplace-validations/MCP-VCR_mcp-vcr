@@ -33,6 +33,26 @@ from .transports.stdio import (
 )
 from .replay import ReplayEngine
 from .generator import GeneratorEngine, DiscoveryResult, ToolCallResult
+from .auditor import (
+    AuditEngine,
+    AuditFinding,
+    AuditResult,
+    is_sensitive_property_name,
+    normalize_property_name,
+)
+from .mutators import Mutation, MutationSet, generate_mutations
+from .fuzzer import FuzzEngine, FuzzResult, FuzzCaseResult
+from .sandbox import SandboxConfig, SandboxedTransport
+from .active_auditor import (
+    ActiveAuditEngine,
+    ActiveAuditResult,
+    ActiveAuditCaseResult,
+    CanaryPayload,
+    generate_canary_payloads,
+    check_canary_echo,
+    redact_canaries,
+)
+from .reporter import ReportEngine, ReportData, ReportSection
 
 __all__ = [
     "Transcript",
@@ -68,5 +88,31 @@ __all__ = [
     "GeneratorEngine",
     "DiscoveryResult",
     "ToolCallResult",
+    "AuditEngine",
+    "AuditFinding",
+    "AuditResult",
+    "is_sensitive_property_name",
+    "normalize_property_name",
+    "Mutation",
+    "MutationSet",
+    "generate_mutations",
+    "FuzzEngine",
+    "FuzzResult",
+    "FuzzCaseResult",
+    "SandboxConfig",
+    "SandboxedTransport",
+    "ActiveAuditEngine",
+    "ActiveAuditResult",
+    "ActiveAuditCaseResult",
+    "CanaryPayload",
+    "generate_canary_payloads",
+    "check_canary_echo",
+    "redact_canaries",
+    "ReportEngine",
+    "ReportData",
+    "ReportSection",
 ]
+
+
+
 
